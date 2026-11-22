@@ -1,5 +1,5 @@
 {
     "enabled": true,
-    "type": "BILLSYS LATEST NEWS",
-    "message": "Stay updated with the latest BILLSYS news, feature releases, system improvements, maintenance schedules, and important announcements. Check this section regularly so you don't miss any updates. Thank you for being part of the BILLSYS community!"
+    "type": "BILLSYS LATEST UPDATE",
+    "message": "• Optimized Payment Reminder\n• Added Purple Theme\n• Added Blue Theme\n• Added Christmas Theme\n• Added Hide Name and Plan of Clients"
 }
